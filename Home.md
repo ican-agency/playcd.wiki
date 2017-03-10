@@ -1,3 +1,5 @@
+https://github.com/Bluegg/craft-deploy/
+
 http://playcd.dev/
 
 **Server**
